@@ -2,15 +2,9 @@
 
 ### 💻 Full-Stack Developer | Backend Engineer | ML Enthusiast
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Computer+Science+Student+%F0%9F%8E%93;Full-Stack+Developer+%F0%9F%9A%80;Backend+Engineering+Enthusiast;Exploring+Machine+Learning+%F0%9F%A4%96;Building+Scalable+Applications](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=600\&lines=Computer+Science+Student+%F0%9F%8E%93;Full-Stack+Developer+%F0%9F%9A%80;Backend+Engineering+Enthusiast;Exploring+Machine+Learning+%F0%9F%A4%96;Building+Scalable+Applications)" alt="Typing SVG" />
-\</p>
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Computer+Science+Student+%F0%9F%8E%93;Full-Stack+Developer+%F0%9F%9A%80;Backend+Engineering+Enthusiast;Exploring+Machine+Learning+%F0%9F%A4%96)
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/amritpandey](https://github.com/amritpandey)">
-&#x20;   \<img src="[https://komarev.com/ghpvc/?username=amritpandey&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=amritpandey\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views" />
-&#x20; \</a>
-\</p>
+![Profile Views](https://komarev.com/ghpvc/?username=amritpandey&label=Profile%20Views&color=0e75b6&style=flat)
 
 ---
 
@@ -19,10 +13,10 @@
 I'm a Computer Science and Engineering undergraduate passionate about building scalable applications, solving challenging problems, and exploring emerging technologies.
 
 - 🎓 B.Tech in Computer Science & Engineering (2027).
-- 💻 Experienced in Full-Stack Development and Backend Engineering.
+- 💻 Full-Stack Development and Backend Engineering.
 - 🔭 Building scalable REST APIs and developer tools.
 - 🧠 Solved 150+ Data Structures & Algorithms problems.
-- ⚙️ Interested in System Design, Backend Architecture, and Distributed Systems.
+- ⚙️ Interested in System Design and Backend Architecture.
 - 🤖 Exploring Machine Learning, Deep Learning, and LLM applications.
 - 🏆 ODDO Hackathon Finalist.
 - 🌱 Always learning and building something new.
@@ -31,35 +25,25 @@ I'm a Computer Science and Engineering undergraduate passionate about building s
 
 ## 🛠️ Tech Stack
 
-### Programming Languages
+**Programming Languages**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=cpp,python,java,js,ts](https://skillicons.dev/icons?i=cpp,python,java,js,ts)" />
-\</p>
+![Languages](https://skillicons.dev/icons?i=cpp,python,java,js,ts)
 
-### Frontend Development
+**Frontend Development**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=react,html,css,tailwind](https://skillicons.dev/icons?i=react,html,css,tailwind)" />
-\</p>
+![Frontend](https://skillicons.dev/icons?i=react,html,css,tailwind)
 
-### Backend Development
+**Backend Development**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express](https://skillicons.dev/icons?i=nodejs,express)" />
-\</p>
+![Backend](https://skillicons.dev/icons?i=nodejs,express)
 
-### Databases & Tools
+**Databases & Tools**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mongodb,mysql,redis,docker,git,github,postman,githubactions,vercel](https://skillicons.dev/icons?i=mongodb,mysql,redis,docker,git,github,postman,githubactions,vercel)" />
-\</p>
+![Tools](https://skillicons.dev/icons?i=mongodb,mysql,redis,docker,git,github,postman,githubactions,vercel)
 
-### Machine Learning
+**Machine Learning**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,pytorch,sklearn](https://skillicons.dev/icons?i=python,pytorch,sklearn)" />
-\</p>
+![ML](https://skillicons.dev/icons?i=python,pytorch,sklearn)
 
 ---
 
@@ -67,10 +51,10 @@ I'm a Computer Science and Engineering undergraduate passionate about building s
 
 ### 1. MODULYN — NPM Developer Toolkit
 
-**Tech Stack:** TypeScript, Node.js, pnpm, Turborepo, Vitest
+**Tech:** TypeScript, Node.js, pnpm, Turborepo, Vitest
 
 - Built a modular NPM toolkit for reusable backend utilities.
-- Developed `@modulyn/core` with structured error handling and type-safe Result patterns.
+- Developed structured error handling and type-safe Result patterns.
 - Implemented configuration management, logging, email, and authentication modules.
 - Organized packages using a TypeScript monorepo architecture.
 - Built and validated 35+ unit tests using Vitest.
@@ -79,7 +63,7 @@ I'm a Computer Science and Engineering undergraduate passionate about building s
 
 ### 2. Weather API
 
-**Tech Stack:** Node.js, Express.js, Redis, Axios, REST API
+**Tech:** Node.js, Express.js, Redis, Axios
 
 - Developed a RESTful Weather API with third-party integration.
 - Implemented Redis caching with TTL-based expiration.
@@ -91,20 +75,19 @@ I'm a Computer Science and Engineering undergraduate passionate about building s
 
 ### 3. Salon Booking Platform
 
-**Tech Stack:** React.js, Node.js, Express.js, MongoDB, Docker, JWT
+**Tech:** React.js, Node.js, Express.js, MongoDB, Docker, JWT
 
 - Developed a full-stack salon booking platform.
 - Implemented JWT authentication and Role-Based Access Control.
 - Built REST APIs for booking, services, stylists, and users.
 - Implemented booking conflict prevention and input validation.
 - Containerized frontend and backend using Docker Compose.
-- Deployed using Vercel and Render.
 
 🔗 [GitHub Repository](https://github.com/amritpandey) | [Live Demo](https://beautisalon.online)
 
 ### 4. AI-Powered Resume Analyzer
 
-**Tech Stack:** Python, Scikit-learn, NLP, Machine Learning
+**Tech:** Python, Scikit-learn, NLP, Machine Learning
 
 - Developed an AI-powered resume analysis application.
 - Implemented automated resume parsing and skill extraction.
@@ -118,9 +101,11 @@ I'm a Computer Science and Engineering undergraduate passionate about building s
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=amritpandey&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=amritpandey\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />   \<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=amritpandey&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=amritpandey\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=amritpandey&show_icons=true&theme=tokyonight&hide_border=true)
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=amritpandey&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=amritpandey\&theme=tokyonight\&hide_border=true)" /> \</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=amritpandey&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=amritpandey&theme=tokyonight&hide_border=true)
 
 ---
 
@@ -135,8 +120,14 @@ I'm a Computer Science and Engineering undergraduate passionate about building s
 
 ## 🌐 Let's Connect
 
-\<p align="center">   \<a href="[https://www.linkedin.com/in/amritpandey](https://www.linkedin.com/in/amritpandey)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />   \</a>   \<a href="[https://github.com/amritpandey](https://github.com/amritpandey)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)" />   \</a>   \<a href="mailto\:amritpandey9695\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge\&logo=gmail)" />   \</a> \</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/amritpandey)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/amritpandey)
+
+[![Email](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail)](mailto:amritpandey9695@gmail.com)
 
 ---
 
-\<p align="center">   ### 💡 "Build. Learn. Break. Fix. Repeat."   \<br/>   ⭐ Thanks for visiting my profile! \</p>
+### 💡 Build. Learn. Break. Fix. Repeat.
+
+⭐ Thanks for visiting my profile!
